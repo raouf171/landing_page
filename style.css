@@ -148,3 +148,35 @@ border-radius: 25px;}
 
 }
 
+footer {
+  background-color: rgb(40, 234, 170);
+  width: 90%;
+  margin: 10px auto;
+  border-radius: 15px;
+  padding:  5px 20px;
+  display: flex;
+  justify-content: space-between;
+}
+.textt h1 {
+  color: #E5E7EB;
+  text-align: left;
+  font-size: 25px;
+
+}
+.textt p {
+  color: #f4f4f4;
+
+}
+footer button {
+  background-color: rgb(40, 234, 170);
+  border: white 1px solid;
+  pad: 5px;
+  border-radius: 15px;
+  padding: 10px;
+}
+footer button:hover {
+  background-color: rgba(237, 174, 28, 0.625);
+  cursor: pointer;
+
+}
+
