@@ -1,0 +1,150 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+}
+
+.blue_part {
+  background-color: #1F2937;
+  min-height: 52vh;
+  color: white;
+  border-bottom: solid whitesmoke 2px;
+  margin-bottom: 30px;
+}
+
+/* 🔹 Navbar */
+.navbar {
+  border-bottom: #f4f4f4 solid 1px;
+  border-bottom-left-radius: 30px ;
+  margin: 0 10px;
+  border-bottom-right-radius: 30px ;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #1F2937;
+  z-index: 10;
+}
+
+.logo h1 {
+  font-size: 24px;
+  white-space: nowrap;
+}
+
+.nav-links ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* 🔹 Content section */
+.text_pic {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 120px 20px 20px; /* 🔥 Push content below navbar */
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center  ; 
+  gap: 10px;
+
+
+}
+.prgrph {
+  flex: 1;
+
+}
+.pics img {
+width: 300px;
+border: gray solid 2px;
+border-radius: 15px;
+
+}
+.text_pic h1 {
+  color: aqua;
+  margin-bottom: 18px;
+}
+.text_pic p {
+  color: rgba(237, 237, 236, 0.501);
+  margin-bottom: 20px;
+}
+.text_pic button {
+  padding: 5px;
+  background-color: aquamarine;
+  border-radius: 20px;
+  border: whitesmoke solid 1px;
+}
+.text_pic button:hover {
+  scale: 1.1;
+  cursor: pointer;
+  background-color: rgb(5, 245, 165);
+}
+
+
+.whitePart h1 {
+  text-align: center;
+  color: #1F2937;
+  font-size: xx-large;
+}
+
+.boxex{
+  display: flex;
+  margin-top: 40px;
+  justify-content: space-between;
+  margin: 40px 15px;
+}
+
+.box1{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: space-between;
+}
+.box1 img {
+  border: rgb(84, 95, 95) solid;
+border-radius: 25px;}
+
+
+
+.greyPart{
+  background-color: #E5E7EB;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 10px;
+  
+ 
+}
+.greyPart strong {
+  display: block;
+  margin-left: 70%;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.greyPart strong:first-letter {
+  font-size: 50px;
+  color: rgb(149, 114, 87);
+}
+.greyPart p {
+  font-size: 26px;
+  color: #1F2937;
+
+}
+
